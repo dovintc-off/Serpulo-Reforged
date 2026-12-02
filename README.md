@@ -1,6 +1,6 @@
 # Serpulo: Reforged
 
-> **Note:** This mode is unfinished! Current ready sectors: 2  Sectors which are in WIP: 0.
+> **Note:** This mode is unfinished! Current ready sectors: 1  Sectors which are in WIP: 0.
 The core concept and initial design of this mod were proposed by **nclr**. This project is an independent implementation and expansion of that idea by Dov1ntc. Also be aware for some stuff which WONT be included in the mod: Other translations excluding Russian and English languages.
 #### **[Our Discord Server](https://discord.gg/cUpa3sReJR)**
 
@@ -30,7 +30,7 @@ Please respect the intellectual property rights of both the original game develo
 | **Mapper** | [nclr](https://github.com/nclr-111) |
 
 ## Special Thanks
-- Grushashusha, Sh1penfire
+- Grushashusha, Sn1penfire
 
 ## License
 
