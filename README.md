@@ -1,4 +1,4 @@
-# SerpuloR (Serpulo Reworked)
+# Serpulo: Reforged
 
 > **Note:** This mode is unfinished! Current ready sectors: 2  Sectors which are in WIP: 0.
 The core concept and initial design of this mod were proposed by **nclr**. This project is an independent implementation and expansion of that idea by Dov1ntc. Also be aware for some stuff which WONT be included in the mod: Other translations excluding Russian and English languages.
@@ -26,7 +26,6 @@ Please respect the intellectual property rights of both the original game develo
 | **Original Concept / Idea** | [nclr](https://github.com/nclr-111)|
 | **Lead Developer & Coder** | [Dovintc](https://github.com/dovintc-off) |
 | **Translator** | [Dovintc](https://github.com/dovintc-off), [nclr](https://github.com/nclr-111) |
-| **Original Artist** | [Anuken](https://github.com/Anuken) (Mindustry Base Assets) |
 | **Asset Editor** | [Dovintc](https://github.com/dovintc-off) |
 | **Mapper** | [nclr](https://github.com/nclr-111) |
 
