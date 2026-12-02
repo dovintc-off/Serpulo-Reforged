@@ -1,7 +1,7 @@
-name: SerpuloR
-displayName: SerpuloR
+name: Serpulo: Reforged
+displayName: Serpulo: Reforged
 description: "Reworks Serpulo's sectors and mechanics (not all of Serpulos mechanics), including extra sectors, remade sectors, and difficulty changes.\n\n[#808080[]]More About Authors:\n[white[]]Concept: nclr\n\nTranslator: Dovintc, nclr\n\nArtist: Anuken (Base Assets)\n\nAssets: Dovintc\n\nMap: nclr"
-author: "Dov1ntc & nclr"
+author: "Dov[#blue]int[]c & nclr"
 subtitle: "Rework Serpulo"
 version: 0.5.5 beta
 minGameVersion: 157
